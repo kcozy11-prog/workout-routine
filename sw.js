@@ -1,7 +1,7 @@
 /* 주간 운동 루틴 v2.1 서비스 워커
    온라인에서는 항상 최신 파일을 먼저 가져와 캐시를 갱신하고,
    오프라인에서는 캐시된 화면을 열어 줍니다. */
-const CACHE = "workout-routine-2026-12-20-v2.1";
+const CACHE = "workout-routine-2026-12-21-v2.2";
 const ASSETS = [
   "./",
   "./index.html",
